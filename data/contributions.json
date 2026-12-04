@@ -9709,6 +9709,18 @@
               "link": "https://github.com/meshcore-dev/MeshCore/commit/0dfd2bcbb89f8d7f250dd84887a394e603f039e5"
             }
           ]
+        },
+        "kicad-footprints": {
+          "authored": [
+            {
+              "id": "359d578ab97b719cc0f4b295801458b9f8d25352",
+              "date": "2026-11-27",
+              "author": "Frieder Schrempf",
+              "email": "frieder@fris.de",
+              "subject": "Fix pads and keepout of Abracon PRO-OB-471 antenna",
+              "link": "https://gitlab.com/kicad/libraries/kicad-footprints/-/commit/359d578ab97b719cc0f4b295801458b9f8d25352"
+            }
+          ]
         }
       }
     }
@@ -10084,6 +10096,17 @@
         "name": "MeshCore",
         "owner": "meshcore-dev"
       }
+    },
+    "kicad-footprints": {
+      "name": "kicad-footprints",
+      "url": "https://gitlab.com/kicad/libraries/kicad-footprints",
+      "giturl": "https://gitlab.com/kicad/libraries/kicad-footprints.git",
+      "gitweburl": "https://gitlab.com/kicad/libraries/kicad-footprints/-/commit/%COMMIT-ID%",
+      "description": "Official KiCad Footprint Libraries for KiCad",
+      "parser": "git",
+      "skip_users": null,
+      "only_users": null,
+      "branch": "master"
     }
   },
   "document": {
