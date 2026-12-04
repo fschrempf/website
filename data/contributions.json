@@ -1,7 +1,7 @@
 {
   "period": {
     "start": "2010-01-01",
-    "end": "2026-11-20"
+    "end": "2026-12-04"
   },
   "authors": {
     "Frieder Schrempf": {
@@ -18,6 +18,94 @@
       "projects": {
         "meta-ked-bsp": {
           "authored": [
+            {
+              "id": "cce5bd30206a446198c085d0ef2c16a9d985064b",
+              "date": "2026-12-02",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "ci: Allow testing pipelines in merge requests",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/cce5bd30206a446198c085d0ef2c16a9d985064b"
+            },
+            {
+              "id": "07fe78d2faddfdaffa3684204e8a40b3e8dbdb07",
+              "date": "2026-12-02",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "tests: ethernet: Use DHCP only on the lab network",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/07fe78d2faddfdaffa3684204e8a40b3e8dbdb07"
+            },
+            {
+              "id": "62e9065d809aa75d047e4f4beb26b9605615affa",
+              "date": "2026-12-01",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "ci: Publish the CI builds only in meta-ked-bsp",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/62e9065d809aa75d047e4f4beb26b9605615affa"
+            },
+            {
+              "id": "8bf1496a2518d37c0fa94a27a3716d9db2054251",
+              "date": "2026-11-30",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "ci: Publish the images of CI builds to the package registry",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/8bf1496a2518d37c0fa94a27a3716d9db2054251"
+            },
+            {
+              "id": "bf0370e16d319c1ae304a7316327d81f502e9bcf",
+              "date": "2026-11-30",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "ci: nightly-report: Use python-gitlab as GitLab API client",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/bf0370e16d319c1ae304a7316327d81f502e9bcf"
+            },
+            {
+              "id": "281b4ca588df505f7d1ccd9e52f3828390a120c8",
+              "date": "2026-11-30",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "Containerfile: Pin the version of python-gitlab",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/281b4ca588df505f7d1ccd9e52f3828390a120c8"
+            },
+            {
+              "id": "95538e1143bb6fc39548a032fc88d12ceec8daef",
+              "date": "2026-11-30",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "ci: deploy: Fail the job if a release upload fails",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/95538e1143bb6fc39548a032fc88d12ceec8daef"
+            },
+            {
+              "id": "8fd0120f6e860b447d872085d1eeedf5f8115e10",
+              "date": "2026-11-30",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "tests: usb_otg: Find the host tether interface in sysfs",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/8fd0120f6e860b447d872085d1eeedf5f8115e10"
+            },
+            {
+              "id": "bea3cc934a4b3c40441da9d5b826cd492945141b",
+              "date": "2026-11-30",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "tests: conf: pi-tron-cm4: Address the DIO GPIO chip by label",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/bea3cc934a4b3c40441da9d5b826cd492945141b"
+            },
+            {
+              "id": "618e59dfa7785b83bccb3aee92de2151deed8a68",
+              "date": "2026-11-25",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "ci: Rebuild the container images on manual runs only on request",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/618e59dfa7785b83bccb3aee92de2151deed8a68"
+            },
+            {
+              "id": "5e765235169ad1aec482218258326fdbef51befa",
+              "date": "2026-11-25",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "ci: container-build: Keep the image matrix out of reach of KAS_VERSION",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/5e765235169ad1aec482218258326fdbef51befa"
+            },
             {
               "id": "5777513f1ce5c881490c273ff92bccad02457589",
               "date": "2026-11-17",
@@ -97,6 +185,54 @@
               "email": "frieder.schrempf@kontron.de",
               "subject": "tests: Add eMMC bus tests",
               "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/ab2350a209fb95468ae936e860c1c5711da0a64f"
+            },
+            {
+              "id": "9c90ded5ce5ebed2c8c352a8a23c11d538923e50",
+              "date": "2026-10-22",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "ci: Build the RAUC feature on mx8mm and by hand on the other platforms",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/9c90ded5ce5ebed2c8c352a8a23c11d538923e50"
+            },
+            {
+              "id": "6c90cdc5e394e0a25bab358cbd19910717a59475",
+              "date": "2026-10-22",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "meta-ked: Move the backup GPT to the end of the device on first boot",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/6c90cdc5e394e0a25bab358cbd19910717a59475"
+            },
+            {
+              "id": "f374bdef94defd7b4f54db4e428d56b7d697d785",
+              "date": "2026-10-22",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "meta-ked-imx: Use GPT for the SD card image except on i.MX6UL",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/f374bdef94defd7b4f54db4e428d56b7d697d785"
+            },
+            {
+              "id": "47e7d992a0e5167d546aa3078fe2f4642282fd7f",
+              "date": "2026-10-21",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "meta-ked: Check the A/B image layout at build time",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/47e7d992a0e5167d546aa3078fe2f4642282fd7f"
+            },
+            {
+              "id": "81d2a700644f44916516f8fe04c041aaa827e6ef",
+              "date": "2026-10-21",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "meta-ked: Remove the userfs and bootfs classes",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/81d2a700644f44916516f8fe04c041aaa827e6ef"
+            },
+            {
+              "id": "71a8e1d4daca12e4a85f752bf85771edaa2f014b",
+              "date": "2026-10-21",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "meta-ked: Add A/B eMMC layout",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/71a8e1d4daca12e4a85f752bf85771edaa2f014b"
             },
             {
               "id": "d2f4b10f78313c8c87b621cbcedbf82732665cb9",
