@@ -138,6 +138,12 @@ projects:
     giturl: https://github.com/meshcore-dev/MeshCore
     gitweburl: https://github.com/meshcore-dev/MeshCore/commit/%COMMIT-ID%
     parser: github
+  kicad-footprints:
+    description: Official KiCad Footprint Libraries for KiCad
+    url: https://gitlab.com/kicad/libraries/kicad-footprints
+    giturl: https://gitlab.com/kicad/libraries/kicad-footprints.git
+    gitweburl: https://gitlab.com/kicad/libraries/kicad-footprints/-/commit/%COMMIT-ID%
+    parser: git
 
 authors:
   Frieder Schrempf:
