@@ -1,7 +1,7 @@
 {
   "period": {
     "start": "2010-01-01",
-    "end": "2026-12-04"
+    "end": "2026-12-11"
   },
   "authors": {
     "Frieder Schrempf": {
@@ -19,6 +19,22 @@
         "meta-ked-bsp": {
           "authored": [
             {
+              "id": "9961a85f278d7db43ac7173f430662446ee62890",
+              "date": "2026-12-07",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "meta-ked: Make the image types a weak machine default",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/9961a85f278d7db43ac7173f430662446ee62890"
+            },
+            {
+              "id": "eceb13ea7fd268fb8f7287a70947b6e4c6773eca",
+              "date": "2026-12-07",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "meta-ked: Rename common.inc to ked-platform-machine.inc",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/eceb13ea7fd268fb8f7287a70947b6e4c6773eca"
+            },
+            {
               "id": "cce5bd30206a446198c085d0ef2c16a9d985064b",
               "date": "2026-12-02",
               "author": "Frieder Schrempf",
@@ -33,6 +49,14 @@
               "email": "frieder.schrempf@kontron.de",
               "subject": "tests: ethernet: Use DHCP only on the lab network",
               "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/07fe78d2faddfdaffa3684204e8a40b3e8dbdb07"
+            },
+            {
+              "id": "0c5f8c6e3ab7a7adb6f535a7b4dd532251b027ba",
+              "date": "2026-12-01",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "meta-ked-imx: trusted-firmware-a: Stagger the A53 core power-up on i.MX8MM",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/0c5f8c6e3ab7a7adb6f535a7b4dd532251b027ba"
             },
             {
               "id": "62e9065d809aa75d047e4f4beb26b9605615affa",
@@ -185,6 +209,70 @@
               "email": "frieder.schrempf@kontron.de",
               "subject": "tests: Add eMMC bus tests",
               "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/ab2350a209fb95468ae936e860c1c5711da0a64f"
+            },
+            {
+              "id": "f8705c66cecb2de7e956530171db453e253788e8",
+              "date": "2026-10-28",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "tests: Log in again after a reboot or watchdog reset",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/f8705c66cecb2de7e956530171db453e253788e8"
+            },
+            {
+              "id": "436b5fce9712db2c2ba5f96b40300ba23cc1761b",
+              "date": "2026-10-27",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "tests: Boot A/B images from the eMMC",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/436b5fce9712db2c2ba5f96b40300ba23cc1761b"
+            },
+            {
+              "id": "f768dcb3ca5243881e01a21e36a9a8422c4b2828",
+              "date": "2026-10-27",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "ci: Build the generic ARM64 machine",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/f768dcb3ca5243881e01a21e36a9a8422c4b2828"
+            },
+            {
+              "id": "9d55382b67379d6c068259f73d68f4cf642ff76e",
+              "date": "2026-10-27",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "meta-ked: Add the generic ARM64 machine kontron-arm64",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/9d55382b67379d6c068259f73d68f4cf642ff76e"
+            },
+            {
+              "id": "835945e47d1c97211cb2d4815a642d1a4b83fb9c",
+              "date": "2026-10-27",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "meta-ked-imx: cfg: Move the i.MX8M options out of the shared fragments",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/835945e47d1c97211cb2d4815a642d1a4b83fb9c"
+            },
+            {
+              "id": "33cf4948b1395a9fd4581e50f4593fff28a85491",
+              "date": "2026-10-27",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "meta-ked: Allow images for machines without a bootloader",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/33cf4948b1395a9fd4581e50f4593fff28a85491"
+            },
+            {
+              "id": "b1ad5536c1b07dda846f2d1f0848fd54908fc97d",
+              "date": "2026-10-27",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "meta-ked-imx: Move the device tree lists to includes",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/b1ad5536c1b07dda846f2d1f0848fd54908fc97d"
+            },
+            {
+              "id": "da02e2bdf90c5765226d1df7c188513e2263f2ff",
+              "date": "2026-10-27",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "subject": "meta-ked: Move the kernel and image settings to ked-machine.inc",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/da02e2bdf90c5765226d1df7c188513e2263f2ff"
             },
             {
               "id": "9c90ded5ce5ebed2c8c352a8a23c11d538923e50",
@@ -5717,6 +5805,22 @@
           ],
           "others": [
             {
+              "id": "56241bdb1d7e982cb1c97cb88bb7a78f64028183",
+              "date": "2026-12-08",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.com",
+              "subject": "meta-ked: ked-ab-image: Make the checks selectable",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/56241bdb1d7e982cb1c97cb88bb7a78f64028183"
+            },
+            {
+              "id": "c8fa6848853f58d672ba7fd9cec0bbb87e339931",
+              "date": "2026-12-08",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.com",
+              "subject": "meta-ked: Select the A/B layout per image",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/c8fa6848853f58d672ba7fd9cec0bbb87e339931"
+            },
+            {
               "id": "74232734df23ffd889b2218a87099916a457a1fe",
               "date": "2024-06-27",
               "author": "Mikhail Vaniulin",
@@ -5768,6 +5872,14 @@
         },
         "Linux Kernel": {
           "authored": [
+            {
+              "id": "09c1dd5c119276c43b381fd9cea36a9fea07da93",
+              "subject": "mtd: spinand: Do not re-enable continuous reads vetoed during variant\u2026",
+              "date": "2026-11-20T12:22:56Z",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "link": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=09c1dd5c119276c43b381fd9cea36a9fea07da93"
+            },
             {
               "id": "ed7c97953012ab2bd025fd93fb86dc233456c7fc",
               "subject": "arm64: dts: imx8mm-kontron: Describe the ethernet PHY LEDs",
