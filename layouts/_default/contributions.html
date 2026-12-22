@@ -6,7 +6,7 @@
 {{ $visible_commits_per_project := 10 }}
 
 {{/* Contributions made with these e-mail addresses were part of paid work. */}}
-{{ $paid_emails := slice "frieder.schrempf@kontron.de" "frieder.schrempf@exceet.de" }}
+{{ $paid_emails := slice "frieder.schrempf@kontron.com" "frieder.schrempf@kontron.de" "frieder.schrempf@exceet.de" }}
 
 <main class="main layout__main">
 <article class="{{ with .Section }}section-{{ . | urlize }} {{ end }}single-view">
