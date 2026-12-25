@@ -1,7 +1,7 @@
 {
   "period": {
     "start": "2010-01-01",
-    "end": "2026-12-11"
+    "end": "2026-12-25"
   },
   "authors": {
     "Frieder Schrempf": {
@@ -10,6 +10,7 @@
         "frieder@fris.de",
         "dev@fris.de",
         "frieder.schrempf@kontron.de",
+        "frieder.schrempf@kontron.com",
         "frieder.schrempf@exceet.de",
         "fr.sc@online.de",
         "frieder.schrempf@online.de",
@@ -18,6 +19,62 @@
       "projects": {
         "meta-ked-bsp": {
           "authored": [
+            {
+              "id": "d2bc02ee44be050fe86bbbea2b99d379e6c6aec8",
+              "date": "2026-12-21",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.com",
+              "subject": "meta-ked-graphics: qt6-config: Fix KMS device on i.MX8M Mini",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/d2bc02ee44be050fe86bbbea2b99d379e6c6aec8"
+            },
+            {
+              "id": "c0c7a88fd256be65c3eb779e46599cc059ce7c44",
+              "date": "2026-12-21",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.com",
+              "subject": "tests: nand: Format the UBI partition before testing it",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/c0c7a88fd256be65c3eb779e46599cc059ce7c44"
+            },
+            {
+              "id": "653473e04a429f5ac9b9faee9699c80df7e74fa4",
+              "date": "2026-12-21",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.com",
+              "subject": "tests: gpio: Support libgpiod v2 on the test station RPis",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/653473e04a429f5ac9b9faee9699c80df7e74fa4"
+            },
+            {
+              "id": "d33ecf7535b6382c63180e4d5bd0ffabac2a499e",
+              "date": "2026-12-21",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.com",
+              "subject": "ci: test: Run the nightly report after all test jobs",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/d33ecf7535b6382c63180e4d5bd0ffabac2a499e"
+            },
+            {
+              "id": "c651018becac0e53c6db0af6391f3b19b453c7f2",
+              "date": "2026-12-10",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.com",
+              "subject": "tests: usb_otg: Find the UMS gadget in sysfs",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/c651018becac0e53c6db0af6391f3b19b453c7f2"
+            },
+            {
+              "id": "56241bdb1d7e982cb1c97cb88bb7a78f64028183",
+              "date": "2026-12-08",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.com",
+              "subject": "meta-ked: ked-ab-image: Make the checks selectable",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/56241bdb1d7e982cb1c97cb88bb7a78f64028183"
+            },
+            {
+              "id": "c8fa6848853f58d672ba7fd9cec0bbb87e339931",
+              "date": "2026-12-08",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.com",
+              "subject": "meta-ked: Select the A/B layout per image",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/c8fa6848853f58d672ba7fd9cec0bbb87e339931"
+            },
             {
               "id": "9961a85f278d7db43ac7173f430662446ee62890",
               "date": "2026-12-07",
@@ -5805,20 +5862,12 @@
           ],
           "others": [
             {
-              "id": "56241bdb1d7e982cb1c97cb88bb7a78f64028183",
-              "date": "2026-12-08",
-              "author": "Frieder Schrempf",
-              "email": "frieder.schrempf@kontron.com",
-              "subject": "meta-ked: ked-ab-image: Make the checks selectable",
-              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/56241bdb1d7e982cb1c97cb88bb7a78f64028183"
-            },
-            {
-              "id": "c8fa6848853f58d672ba7fd9cec0bbb87e339931",
-              "date": "2026-12-08",
-              "author": "Frieder Schrempf",
-              "email": "frieder.schrempf@kontron.com",
-              "subject": "meta-ked: Select the A/B layout per image",
-              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/c8fa6848853f58d672ba7fd9cec0bbb87e339931"
+              "id": "f738471792e43f470614bf87f962ae19a4692ddc",
+              "date": "2026-11-02",
+              "author": "Venko Janev",
+              "email": "venko.janev@kontron.mk",
+              "subject": "meta-ked-graphics: kontron-demo: Add Qt6 demo application",
+              "link": "https://git.kontron-electronics.de/sw/ked/meta-ked-bsp/-/commit/f738471792e43f470614bf87f962ae19a4692ddc"
             },
             {
               "id": "74232734df23ffd889b2218a87099916a457a1fe",
@@ -5872,6 +5921,38 @@
         },
         "Linux Kernel": {
           "authored": [
+            {
+              "id": "9ca94cd94e486b6a84b1aef48b5a59ce066f3fbf",
+              "subject": "arm64: dts: imx93-kontron: Fix GPIO labels according to OSM spec",
+              "date": "2026-11-25T15:14:16Z",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "link": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=9ca94cd94e486b6a84b1aef48b5a59ce066f3fbf"
+            },
+            {
+              "id": "633116b74a75e9d1646c05e4597cdcfa6cc36c70",
+              "subject": "arm64: dts: imx93-kontron: Fix UART RTS/CTS pad names",
+              "date": "2026-11-25T15:14:15Z",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "link": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=633116b74a75e9d1646c05e4597cdcfa6cc36c70"
+            },
+            {
+              "id": "debe3dcbaf4ba3a211cc5d9df38575ae7b58da90",
+              "subject": "arm64: dts: imx93-kontron: Fix ETH_B_TXD GPIO labels",
+              "date": "2026-11-25T15:14:13Z",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "link": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=debe3dcbaf4ba3a211cc5d9df38575ae7b58da90"
+            },
+            {
+              "id": "89d143f774eb2c0dd938c6e554b96a2b21e4c4ee",
+              "subject": "arm64: dts: imx8mp-kontron: Fix GPIO for DL panel standby signal",
+              "date": "2026-11-25T15:14:03Z",
+              "author": "Frieder Schrempf",
+              "email": "frieder.schrempf@kontron.de",
+              "link": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=89d143f774eb2c0dd938c6e554b96a2b21e4c4ee"
+            },
             {
               "id": "09c1dd5c119276c43b381fd9cea36a9fea07da93",
               "subject": "mtd: spinand: Do not re-enable continuous reads vetoed during variant\u2026",
